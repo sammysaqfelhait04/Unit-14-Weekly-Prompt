@@ -1,0 +1,20 @@
+Colormaps are used extensively with scientific data. How are these applied when visualizing measurable phenomenon like temperatures or rainfall? 
+Reference your textbook or the internet. Cite examples that you find interesting.
+
+
+Colormaps are used a lot in science to help people understand data easier. Instead of only numbers, we use colors to show values.
+ For example, in temperature maps, blue color usually means cold and red means hot. 
+This way, we can quickly see which places are colder or hotter without reading every number.
+
+Also, for rainfall, colormaps help to show how much rain is in different areas. Light colors can mean little rain, and darker colors can mean heavy rain. 
+This makes it simple to compare places.
+
+There are different types of colormaps. One common type is sequential colormap, where color changes slowly from light to dark.
+ This is good for things like temperature because values go from low to high.
+
+In Python, we can use Matplotlib to create these maps.
+ I think colormaps are very helpful because they make data more clear and easy to understand, especially for visual learners.
+
+
+
+https://matplotlib.org/stable/users/explain/colors/colormaps.html
